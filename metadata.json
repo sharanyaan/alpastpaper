@@ -1,0 +1,6 @@
+{
+  "name": "SiteFrame",
+  "description": "Convert any website into an installable PWA, mobile wrapper, or desktop app with live device previews and ready-to-build export bundles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
